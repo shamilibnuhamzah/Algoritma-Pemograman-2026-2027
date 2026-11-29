@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@font-face {
+  font-family: 'pixel';
+  src: url('/public/Press_Start_2P/PressStart2P-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+*{
+  font-family: pixel;
+}
+.home {
+    background-image: url(bg-web-revi.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE / Edge lama */
+  scrollbar-width: none;     /* Firefox */
+}
