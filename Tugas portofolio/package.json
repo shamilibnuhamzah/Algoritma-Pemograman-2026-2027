@@ -4,7 +4,8 @@
   "description": "Membuat portofolio website",
   "keywords": [
     "portofolio",
-    "website"
+    "website",
+    "gamedev portofolio"
   ],
   "license": "MIT",
   "author": "Shamil ibnu hamzah",
@@ -16,6 +17,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "gsap": "^3.15.1",
     "tailwindcss": "^4.3.5",
     "three": "^0.187.0"
   },

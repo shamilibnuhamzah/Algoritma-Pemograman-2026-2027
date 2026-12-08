@@ -5,10 +5,10 @@ import * as THREE from 'three';
 // 1. CONTAINER
 // =================================
 
-const container = document.querySelector("#layer-1");
+const container = document.querySelector(".layer4");
 
 if (!container) {
-    throw new Error("Layer 1 tidak ditemukan!");
+    throw new Error("Layer 4 tidak ditemukan!");
 }
 
 // =================================
@@ -310,3 +310,7 @@ const resizeObserver = new ResizeObserver(() => {
 });
 
 resizeObserver.observe(container);
+
+console.log("Container:", container);
+console.log("Width:", container.clientWidth);
+console.log("Height:", container.clientHeight);
